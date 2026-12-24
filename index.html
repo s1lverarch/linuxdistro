@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Add in <head> -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.3.2/css/flag-icons.min.css" />
+
+<!-- Basic -->
+<title>SilverArch Linux Distribution</title>
+<meta name="description" content="SilverArch Linux: the first Tunisian indie open source Linux distribution, built on Arch. SilverNebula repository, SilverSaphire installer and Slite container engine.">
+<meta name="keywords" content="SilverArch Linux, Linux, Arch Linux, open source OS, open source operating system, Linux distribution, Arch-based distro, Tunisian Linux, indie Linux distro, SilverNebula, SilverSaphire, Slite, Silvercore">
+<meta name="author" content="Silvercore">
+<meta name="robots" content="index, follow">
+<meta name="revisit-after" content="7 days">
+<meta name="disclaimer" content="SilverArch Linux is not affiliated with or sponsored by Arch Linux.">
+<link rel="canonical" href="https://s1lverarch.github.io/linuxdistro/">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+
+<!-- Languages -->
+<meta http-equiv="content-language" content="en, ar, fr, ru, es, id, bn, ur, ms, fa">
+<meta name="description" lang="ar" content="SilverArch Linux: أول توزيعة لينكس تونسية مستقلة مفتوحة المصدر مبنية على Arch.">
+<meta name="description" lang="fr" content="SilverArch Linux : la première distribution Linux tunisienne indépendante, open source, basée sur Arch.">
+<meta name="description" lang="ru" content="SilverArch Linux: первый тунисский независимый дистрибутив Linux с открытым исходным кодом на основе Arch.">
+<link rel="alternate" hreflang="en" href="https://s1lverarch.github.io/linuxdistro/?lang=en">
+<link rel="alternate" hreflang="ar" href="https://s1lverarch.github.io/linuxdistro/?lang=ar">
+<link rel="alternate" hreflang="fr" href="https://s1lverarch.github.io/linuxdistro/?lang=fr">
+<link rel="alternate" hreflang="ru" href="https://s1lverarch.github.io/linuxdistro/?lang=ru">
+<link rel="alternate" hreflang="es" href="https://s1lverarch.github.io/linuxdistro/?lang=es">
+<link rel="alternate" hreflang="id" href="https://s1lverarch.github.io/linuxdistro/?lang=id">
+<link rel="alternate" hreflang="bn" href="https://s1lverarch.github.io/linuxdistro/?lang=bn">
+<link rel="alternate" hreflang="ur" href="https://s1lverarch.github.io/linuxdistro/?lang=ur">
+<link rel="alternate" hreflang="ms" href="https://s1lverarch.github.io/linuxdistro/?lang=ms">
+<link rel="alternate" hreflang="fa" href="https://s1lverarch.github.io/linuxdistro/?lang=fa">
+<link rel="alternate" hreflang="x-default" href="https://s1lverarch.github.io/linuxdistro/">
+
+<!-- Geo -->
+<meta name="geo.region" content="TN">
+<meta name="geo.country" content="Tunisia">
+<meta name="geo.placename" content="Tunisia">
+
+<!-- Open Graph -->
+<meta property="og:site_name" content="SilverArch Project">
+<meta property="og:title" content="SilverArch Linux Distribution">
+<meta property="og:description" content="The first Tunisian indie open source Linux distribution, built on Arch.">
+<meta property="og:url" content="https://s1lverarch.github.io/linuxdistro/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_TN">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="ru_RU">
+
+<!-- Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SilverArch Linux",
+  "url": "https://s1lverarch.github.io/linuxdistro/",
+  "description": "The first Tunisian indie open source Linux distribution, built on Arch.",
+  "operatingSystem": "Linux",
+  "applicationCategory": "OperatingSystem",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "inLanguage": ["en", "ar", "fr", "ru", "es", "id", "bn", "ur", "ms", "fa"],
+  "author": {"@type": "Person", "name": "Silvercore"}
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Science+Gothic&family=Baloo+Bhaijaan+2:wght@400;500;600;700;800&family=Baloo+Da+2:wght@400;500;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="nav-inner" id="nav-inner">
+    <a class="brand" href="#top"><img src="assets/silverarch.png" alt="" width="30" height="30"><span>SilverArch Linux</span></a>
+    <ul class="nav-links" id="nav-links">
+     <li><a href="#repos">Repos</a></li>
+     <li><a href="#features">Features</a></li>
+     <li><a href="#tools">Tools</a></li>
+     <li><a href="#slite">Slite</a></li>
+     <li><a href="#download">ISO</a></li>
+     <li><a href="#setup">Repo Setup</a></li>
+     <li><a href="#community">Community</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="search">
+        <input id="search-input" class="search-input" type="search" autocomplete="off" aria-label="Search" placeholder="Search repos, commands, sections…">
+        <kbd>/</kbd>
+        <div id="search-results" class="glass search-results" role="listbox"></div>
+      </div>
+    <div class="lang">
+  <button class="globe-btn" aria-label="Language" aria-haspopup="true"><i data-icon="globe"></i></button>
+  <div class="lang-menu" role="menu">
+    <button class="lang-opt" data-lang-opt="en" role="menuitem">
+      <span class="fi fi-gb"></span> <span>English</span><small>EN</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="ar" role="menuitem">
+      <span class="fi fi-sa"></span> <span>العربي</span><small>AR</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="fr" role="menuitem">
+      <span class="fi fi-fr"></span> <span>Français</span><small>FR</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="ru" role="menuitem">
+      <span class="fi fi-ru"></span> <span>Русский</span><small>RU</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="es" role="menuitem">
+      <span class="fi fi-es"></span> <span>Español</span><small>ES</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="id" role="menuitem">
+      <span class="fi fi-id"></span> <span>Bahasa Indonesia</span><small>ID</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="bn" role="menuitem">
+      <span class="fi fi-bd"></span> <span>বাংলা</span><small>BN</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="ur" role="menuitem">
+      <span class="fi fi-pk"></span> <span>اردو</span><small>UR</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="ms" role="menuitem">
+      <span class="fi fi-my"></span> <span>Bahasa Melayu</span><small>MS</small>
+    </button>
+    <button class="lang-opt" data-lang-opt="fa" role="menuitem">
+      <span class="fi fi-ir"></span> <span>فارسی</span><small>FA</small>
+    </button>
+  </div>
+</div>
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle theme"></button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-sheet"><i data-icon="menu"></i></button>
+    </div>
+  </div>
+  <div class="nav-sheet glass" id="nav-sheet">
+    <a href="#repos"><i data-icon="github" data-size="sm"></i><span data-i18n="nav_repos">Repos</span></a>
+    <a href="#explore"><i data-icon="star" data-size="sm"></i><span data-i18n="nav_apps">Apps</span></a>
+    <a href="#docs"><i data-icon="terminal" data-size="sm"></i><span data-i18n="nav_docs">Commands</span></a>
+    <a href="#installer"><i data-icon="settings" data-size="sm"></i><span data-i18n="nav_installer">Installer</span></a>
+    <a href="#iso"><i data-icon="disc" data-size="sm"></i><span data-i18n="nav_iso">ISO</span></a>
+    <a href="#setup"><i data-icon="package" data-size="sm"></i><span data-i18n="nav_setup">Repo setup</span></a>
+    <a href="#slite"><i data-icon="box" data-size="sm"></i><span data-i18n="nav_slite">Slite</span></a>
+    <a href="#community"><i data-icon="users" data-size="sm"></i><span data-i18n="nav_community">Community</span></a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill"><span class="dot"></span><span data-i18n="hero_badge">Tunisian · Indie · Arch-based</span></span>
+      <h1><span data-i18n="hero_h1a">Built for</span> <span data-i18n="hero_h1b">speed and control</span></h1>
+      <p class="lead" data-i18n="hero_lead">SilverArch Linux is the first Tunisian indie Linux distribution.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#iso"><i data-icon="download"></i><span data-i18n="btn_iso">Download ISO</span></a>
+        <a class="btn" href="#repos"><i data-icon="github"></i><span data-i18n="btn_repos">Browse repositories</span></a>
+        <a class="btn" href="https://discord.gg/eBgVHSPru9" target="_blank" rel="noopener"><i data-icon="message"></i><span data-i18n="btn_discord">Discord</span></a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6</b><span data-i18n="stat_repos">Repositories</span></div>
+        <div class="stat"><b id="stat-pkgs">6</b><span data-i18n="stat_pkgs">Repo packages</span></div>
+        <div class="stat"><b>GPL-3.0</b><span data-i18n="stat_license">License</span></div>
+        <div class="stat"><b>x86_64</b><span data-i18n="stat_arch">Architecture</span></div>
+      </div>
+    </div>
+    <div class="glass term">
+      <div class="term-head"><i style="background:#ff5f6e"></i><i style="background:#fde68a"></i><i style="background:#4ade80"></i><span style="margin-inline-start:8px">silverarch — boot</span></div>
+      <div class="term-body" id="boot-body"></div>
+    </div>
+  </div>
+</header>
+
+<section id="explore">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="explore_eyebrow">// explore</span>
+      <h2 data-i18n="explore_h2">Everything in one place</h2>
+      <p class="lead" data-i18n="explore_lead">Projects, apps, the installer, pacman and the distribution.</p></div>
+    <div class="tabs-wrap rv">
+      <button class="tabs-toggle glass" id="tabs-toggle" aria-expanded="false" aria-controls="tabs-menu"><i data-icon="menu"></i><span data-i18n="tabs_menu">Sections</span></button>
+      <div class="tabs glass" id="tabs-menu" role="tablist" aria-label="Explore">
+      <button class="tab" role="tab" data-tab="projects" aria-selected="true"><i data-icon="package" data-size="sm"></i><span data-i18n="tab_projects">Projects</span></button>
+      <button class="tab" role="tab" data-tab="apps" aria-selected="false"><i data-icon="disc" data-size="sm"></i><span data-i18n="tab_apps">My apps</span></button>
+      <button class="tab" role="tab" data-tab="installer" aria-selected="false"><i data-icon="settings" data-size="sm"></i><span data-i18n="tab_installer">Installer</span></button>
+      <button class="tab" role="tab" data-tab="pacman" aria-selected="false"><i data-icon="terminal" data-size="sm"></i><span data-i18n="tab_pacman">Pacman</span></button>
+      <button class="tab" role="tab" data-tab="distro" aria-selected="false"><i data-icon="shield" data-size="sm"></i><span data-i18n="tab_distro">Distro</span></button>
+    </div>
+    </div>
+
+    <div class="glass tab-panel active" role="tabpanel" id="panel-projects"><div class="tab-grid" id="tab-projects"></div></div>
+
+    <div class="glass tab-panel" role="tabpanel" id="panel-apps">
+      <div class="app-icons" id="app-icons" role="list"></div>
+      <div class="app-detail" id="app-detail" aria-live="polite"></div>
+    </div>
+
+    <div class="glass tab-panel" role="tabpanel" id="panel-installer">
+      <ol class="steps" id="steps" style="margin-top:0"></ol>
+      <div class="keys">
+        <span class="key"><b>↑ ↓</b> <span data-i18n="keys_move">move</span></span>
+        <span class="key"><b>enter</b> <span data-i18n="keys_select">select</span></span>
+        <span class="key"><b>b</b> <span data-i18n="keys_back">back</span></span>
+        <span class="key"><b>s</b> / <b>tab</b> <span data-i18n="keys_skip">skip</span></span>
+        <span class="key"><b>esc</b> <span data-i18n="keys_cancel">cancel</span></span>
+        <span class="key"><b>q</b> <span data-i18n="keys_quit">quit</span></span>
+      </div>
+    </div>
+
+    <div class="glass tab-panel" role="tabpanel" id="panel-pacman">
+      <div class="cmdline"><code>curl -fLO https://s1lverarch.github.io/linuxdistro/keys/silvernebula.gpg</code><button class="copy" data-copy="curl -fLO https://s1lverarch.github.io/linuxdistro/keys/silvernebula.gpg"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+      <div class="cmdline"><code>gpg --show-keys --with-fingerprint silvernebula.gpg</code><button class="copy" data-copy="gpg --show-keys --with-fingerprint silvernebula.gpg"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+      <div class="cmdline"><code>sudo pacman-key --add silvernebula.gpg</code><button class="copy" data-copy="sudo pacman-key --add silvernebula.gpg"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+      <div class="cmdline"><code>sudo pacman-key --lsign-key 8EA07B2205012BA364DBB14BCC892E251DCD1C44</code><button class="copy" data-copy="sudo pacman-key --lsign-key 8EA07B2205012BA364DBB14BCC892E251DCD1C44"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+    </div>
+
+    <div class="glass tab-panel" role="tabpanel" id="panel-distro">
+      <h3 style="color:var(--strong);font-size:1.4rem;margin-bottom:12px" data-i18n="distro_title">SilverArch Linux</h3>
+      <p class="lead" data-i18n="distro_text">A Tunisian indie Linux distribution based on Arch.</p>
+      <ul class="plain-list" style="margin-top:20px">
+        <li><span data-i18n="distro_base">Base</span></li>
+        <li><span data-i18n="distro_repo">Repository</span></li>
+        <li><span data-i18n="distro_tools">Tools</span></li>
+        <li><span data-i18n="distro_license">License</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="gallery_eyebrow">// gallery</span>
+      <h2 data-i18n="gallery_h2">Wallpapers</h2>
+      <p class="lead" data-i18n="gallery_lead">Tap an image to open it full screen.</p></div>
+    <div class="gallery">
+      <button class="g-item glass rv" data-g="1" aria-label="Wallpaper 1"><img src="assets/gallery-1.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="g-item glass rv" data-g="2" aria-label="Wallpaper 2"><img src="assets/gallery-2.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="g-item glass rv" data-g="3" aria-label="Wallpaper 3"><img src="assets/gallery-3.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="g-item glass rv" data-g="4" aria-label="Wallpaper 4"><img src="assets/gallery-4.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="g-item glass rv" data-g="5" aria-label="Wallpaper 5"><img src="assets/gallery-5.jpg" alt="" loading="lazy" decoding="async"></button>
+      <button class="g-item glass rv" data-g="6" aria-label="Wallpaper 6"><img src="assets/gallery-6.jpg" alt="" loading="lazy" decoding="async"></button>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true">
+  <button class="lb-close icon-btn glass" data-lb="close" aria-label="Close"><i data-icon="close"></i></button>
+  <button class="lb-nav icon-btn glass" data-lb="prev" aria-label="Previous"><i data-icon="chevron-left"></i></button>
+  <img id="lb-img" alt="">
+  <button class="lb-nav icon-btn glass" data-lb="next" aria-label="Next"><i data-icon="chevron-right"></i></button>
+</div>
+
+<section id="lab">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="lab_eyebrow">// lab</span>
+      <h2 data-i18n="lab_h2">Tools on this site</h2>
+      <p class="lead" data-i18n="lab_lead">Live data from the real repository, GitHub and the installer.</p></div>
+
+      <div class="glass lab-card rv">
+        <h3 data-i18n="cl_h">Changelog</h3>
+        <p class="lab-note" data-i18n="cl_note">Latest commits from GitHub, grouped by type.</p>
+        <div class="lab-bar"><select id="cl-repo" class="lab-input" aria-label="Repository"></select></div>
+        <ul id="cl-list" class="cl-list"></ul>
+      </div>
+
+      <div class="glass lab-card lab-wide rv">
+        <h3 data-i18n="th_h">Installer themes</h3>
+        <p class="lab-note" data-i18n="th_note">Pick a theme to preview the installer colours. This does not change the site.</p>
+        <div id="th-chips" class="th-chips"></div>
+        <div class="th-stage">
+          <div id="th-preview" class="th-preview">
+            <div class="th-top">SU - Silveruim</div>
+            <div class="th-body">
+              <div class="th-side"><div class="th-on">▶ Theme</div><div class="th-ok">✓ Language</div><div>  Keyboard</div><div>  Timezone</div></div>
+              <div class="th-main"><div class="th-title">Choose Installer Theme</div>
+                <div class="th-opt th-sel">▶  SilverCore   <span class="th-warn">recommended</span></div>
+                <div class="th-opt">   Crimson</div><div class="th-opt">   Aurora</div><div class="th-opt">   Nebula</div>
+              </div>
+            </div>
+            <div class="th-foot">↑↓ navigate   enter select   q quit</div>
+          </div>
+          <pre id="th-code" class="th-code"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="repos">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="repos_eyebrow">// projects</span>
+      <h2 data-i18n="repos_h2">Repositories</h2>
+      <p class="lead" data-i18n="repos_lead">Each card links to the real repository.</p></div>
+    <div class="repo-layout">
+      <div class="repo-grid" id="repo-grid"></div>
+      <figure class="glass preview rv" aria-label="Trailer preview">
+        <video id="preview-video" src="assets/trailer.mp4" muted loop playsinline preload="metadata" controls></video>
+        <figcaption data-i18n="preview_caption">Trailer preview</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="docs">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="docs_eyebrow">// reference</span>
+      <h2 data-i18n="docs_h2">Command reference</h2>
+      <p class="lead" data-i18n="docs_lead">Only commands that exist in the code.</p></div>
+    <div class="docs"><div id="docs-box"></div></div>
+  </div>
+</section>
+
+<section id="iso">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="iso_eyebrow">// installation media</span>
+      <h2 data-i18n="iso_h2">Download the ISO</h2>
+      <p class="lead" data-i18n="iso_lead">Verify the checksum before you install.</p></div>
+    <div class="glass iso rv">
+      <div>
+        <span class="tag">v2026.06.22 · x86_64</span>
+        <h3>SilverArch Full ISO</h3>
+        <div class="facts-grid">
+          <div class="fact"><b>1.1 GB</b><span data-i18n="iso_size">Size</span></div>
+          <div class="fact"><b>UEFI</b><span data-i18n="iso_boot">Boot</span></div>
+          <div class="fact"><b>Legacy</b><span data-i18n="iso_boot">Boot</span></div>
+        </div>
+        <div class="sha"><b data-i18n="iso_sha">SHA256</b><br><span id="iso-sha"></span></div>
+      </div>
+      <div class="iso-cta">
+        <a class="btn btn-primary" id="iso-link" href="#" target="_blank" rel="noopener"><i data-icon="download"></i><span data-i18n="iso_download">Open release page</span></a>
+        <button class="btn copy" data-copy="e03e748a145c65a43b21eaddf07be2e9520dc2ad89cbfa6243f203b756526bb7"><i data-icon="copy"></i><span data-i18n="iso_copy">Copy checksum</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="setup">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="setup_eyebrow">// pacman</span>
+      <h2 data-i18n="setup_h2">Add the SilverNebula repository</h2>
+      <p class="lead" data-i18n="setup_lead">Import and verify the key first, then add the repository with signatures required.</p></div>
+    <div class="setup">
+      <div class="glass step-card rv">
+        <span class="n"><i data-icon="shield" data-size="sm"></i>STEP 1</span>
+        <h3 data-i18n="step1_title">Import and verify the key</h3>
+        <p data-i18n="step1_text">Download the public key and check its fingerprint.</p>
+        <div class="code"><div class="code-h">terminal <button class="copy" data-copy="curl -fLO https://s1lverarch.github.io/linuxdistro/keys/silvernebula.gpg&#10;gpg --show-keys --with-fingerprint silvernebula.gpg&#10;sudo pacman-key --add silvernebula.gpg&#10;sudo pacman-key --lsign-key 8EA07B2205012BA364DBB14BCC892E251DCD1C44"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+          <pre>curl -fLO https://s1lverarch.github.io/linuxdistro/keys/silvernebula.gpg
+gpg --show-keys --with-fingerprint silvernebula.gpg
+sudo pacman-key --add silvernebula.gpg
+sudo pacman-key --lsign-key 8EA07B2205012BA364DBB14BCC892E251DCD1C44</pre></div>
+        <p class="mono" style="font-size:.74rem;color:var(--dim2)">8EA0 7B22 0501 2BA3 64DB B14B CC89 2E25 1DCD 1C44 · <span data-i18n="step1_fp">If the fingerprint differs, stop.</span></p>
+      </div>
+      <div class="glass step-card rv">
+        <span class="n"><i data-icon="plus" data-size="sm"></i>STEP 2</span>
+        <h3 data-i18n="step2_title">Add the repository, signed</h3>
+        <p data-i18n="step2_text">Append this block to /etc/pacman.conf.</p>
+        <div class="code"><div class="code-h">pacman.conf <button class="copy" data-copy="[silvernebula]&#10;SigLevel = Required DatabaseOptional&#10;Server   = https://raw.githubusercontent.com/s1lverarch/silvernebula/main/$arch"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+          <pre>[silvernebula]
+SigLevel = Required DatabaseOptional
+Server   = https://raw.githubusercontent.com/s1lverarch/silvernebula/main/$arch</pre></div>
+      </div>
+      <div class="glass step-card rv">
+        <span class="n"><i data-icon="refresh" data-size="sm"></i>STEP 3</span>
+        <h3 data-i18n="step3_title">Sync and install the keyring</h3>
+        <p data-i18n="step3_text">The keyring package keeps the keys updated.</p>
+        <div class="code"><div class="code-h">terminal <button class="copy" data-copy="sudo pacman -Syu&#10;sudo pacman -S silvernebula-keyring"><i data-icon="copy" data-size="sm"></i><span data-i18n="copy">Copy</span></button></div>
+          <pre>sudo pacman -Syu
+sudo pacman -S silvernebula-keyring</pre></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="slite">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="slite_eyebrow">// container engine</span>
+      <h2 data-i18n="slite_h2">Slite</h2>
+      <p class="lead" data-i18n="slite_lead">A rootless, proot-based engine.</p></div>
+    <div class="glass rv" style="padding:24px;margin-top:36px">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
+        <b style="color:var(--strong)" data-i18n="slite_targets">Target distributions</b>
+        <span class="tag"><span id="distro-count">49</span> <span data-i18n="slite_listed">listed</span></span>
+      </div>
+      <div class="distros" id="distros"></div>
+    </div>
+  </div>
+</section>
+
+<section id="origin">
+  <div class="wrap origin">
+    <div class="rv">
+      <span class="eyebrow" data-i18n="origin_eyebrow">// origin</span>
+      <h2 data-i18n="origin_h2">Built by Silvercore</h2>
+      <p data-i18n="origin_p1">SilverArch Linux started as a personal project.</p>
+      <p data-i18n="origin_p2">It is the first Tunisian indie Linux distribution.</p>
+    </div>
+    <div class="rv">
+      <div class="glass profile">
+        <img src="assets/avatar.jpg" alt="Silvercore" loading="lazy">
+        <div><b>Silvercore (s1lverarch)</b><span>Tunisia</span>
+          <span class="mono" style="color:var(--accent);margin-top:6px">s1lv3rcore@proton.me</span></div>
+      </div>
+      <div class="glass news-feed">
+        <div class="news-feed-bar"><span>www.phoronix.com · <span data-i18n="news_rss">RSS</span> Feed</span><span data-i18n="news_live">live</span></div>
+        <h4 class="news-title" data-i18n="news_title">Latest from Phoronix</h4>
+        <ul class="news" id="news-list"></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="community">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow" data-i18n="community_eyebrow">// community</span>
+      <h2 data-i18n="community_h2">Get involved</h2>
+      <p class="lead" data-i18n="community_lead">Speakers of Arabic, French, English and Russian are welcome.</p></div>
+    <div class="community">
+      <a class="glass cta rv" href="https://discord.gg/eBgVHSPru9" target="_blank" rel="noopener"><h3><i data-icon="message"></i>Discord</h3><p data-i18n="community_discord">Join the Discord server</p><span class="go">discord.gg →</span></a>
+      <a class="glass cta rv" href="https://github.com/s1lverarch" target="_blank" rel="noopener"><h3><i data-icon="github"></i>GitHub</h3><p data-i18n="community_github">Browse the code</p><span class="go">github.com/s1lverarch →</span></a>
+      <a class="glass cta rv" href="https://silverarchlinux.miraheze.org/wiki/" target="_blank" rel="noopener"><h3><i data-icon="book"></i>Wiki</h3><p data-i18n="community_wiki">Read the wiki</p><span class="go">silverarchlinux.miraheze.org →</span></a>
+      <a class="glass cta rv" href="mailto:s1lv3rcore@proton.me"><h3><i data-icon="mail"></i>Contact</h3><p data-i18n="community_contact">Contact the maintainer</p><span class="go">s1lv3rcore@proton.me</span></a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap" style="margin-top:40px">
+  <div class="glass pal rv">
+    <p><i data-icon="flag" class="ic"></i> <b data-i18n="palestine_title">We stand with Palestine.</b> <span data-i18n="palestine_text">Free Palestine.</span></p>
+    <a class="btn btn-primary" href="https://www.unrwa.org" target="_blank" rel="noopener"><i data-icon="external"></i><span data-i18n="palestine_btn">Learn more about the Palestine war</span></a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <div class="brand"><img src="assets/silverarch.png" alt="" width="28" height="28"> SilverArch Linux</div>
+        <p data-i18n="footer_tag">Tunisian indie, Arch-based, minimal.</p>
+      </div>
+      <div><h4 data-i18n="footer_project">Project</h4>
+        <a href="#repos"><i data-icon="github" data-size="sm"></i>Repositories</a>
+        <a href="#explore"><i data-icon="star" data-size="sm"></i>Apps</a>
+        <a href="#slite"><i data-icon="box" data-size="sm"></i>Slite</a>
+        <a href="#iso"><i data-icon="disc" data-size="sm"></i>ISO</a></div>
+      <div><h4 data-i18n="footer_docs">Docs</h4>
+        <a href="#docs"><i data-icon="terminal" data-size="sm"></i>Commands</a>
+        <a href="#setup"><i data-icon="package" data-size="sm"></i>Repo setup</a>
+        <a href="https://silverarchlinux.miraheze.org/wiki/" target="_blank" rel="noopener"><i data-icon="book" data-size="sm"></i>Wiki</a></div>
+      <div><h4 data-i18n="footer_community">Community</h4>
+        <a href="https://discord.gg/eBgVHSPru9" target="_blank" rel="noopener"><i data-icon="message" data-size="sm"></i>Discord</a>
+        <a href="https://github.com/s1lverarch" target="_blank" rel="noopener"><i data-icon="github" data-size="sm"></i>GitHub</a>
+        <a href="mailto:s1lv3rcore@proton.me"><i data-icon="mail" data-size="sm"></i>Contact</a></div>
+    </div>
+    <div class="copyright">
+  <span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="license.html">© 2026 SilverArch Linux · By Silvercore</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="i18n.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+<script src="gallery.js"></script>
+<script src="lab.js"></script>
+</body>
+</html>
