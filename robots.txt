@@ -1,5 +1,5 @@
 # SilverArch Linux — robots.txt
-# https://s1lverarch.github.io/linuxdistro/
+# https://silverarch.pages.dev/
 
 User-agent: Googlebot
 Allow: /
@@ -47,4 +47,4 @@ Disallow: /
 User-agent: Omgilibot
 Disallow: /
 
-Sitemap: https://s1lverarch.github.io/linuxdistro/sitemap.xml
+Sitemap: https://silverarch.pages.dev/sitemap.xml

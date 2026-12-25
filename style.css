@@ -602,3 +602,80 @@ footer { position: relative; z-index: 5; }
 
 /* Bengali: the Orbitron and Science Gothic headings have no Bengali glyphs, so use Baloo Da 2 everywhere */
 html[lang="bn"], html[lang="bn"] body, html[lang="bn"] :is(h1,h2,h3,h4,h5,h6,p,li,a,span,b,strong,small,button,label,summary,div,input,textarea,td,th,.legal,.legal-back) { font-family: 'Baloo Da 2', 'Noto Sans Bengali', system-ui, sans-serif; }
+
+/* Latin letters everywhere in Orbitron. Other scripts fall back per character to Baloo / Noto / Plex.
+   Code stays monospace. Placed last so it overrides the RTL and Bengali rules above. */
+html[lang] body, html[lang] body :is(h1,h2,h3,h4,h5,h6,p,li,a,span,b,strong,small,button,label,summary,div,input,textarea,td,th) {
+  font-family: 'Orbitron', 'Baloo Bhaijaan 2', 'Baloo Da 2', 'Noto Sans Bengali', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+}
+html[lang] body :is(code, pre, kbd, samp) { font-family: var(--mono, monospace); }
+
+/* Monospace labels and code: JetBrains Mono (restores every var(--mono) rule above the Orbitron override) */
+html[lang] code, html[lang] pre, html[lang] .mono { font-family: var(--mono); }
+html[lang] .eyebrow { font-family: var(--mono); }
+html[lang] .pill { font-family: var(--mono); }
+html[lang] .nav-links a { font-family: var(--mono); }
+html[lang] .search kbd { font-family: var(--mono); }
+html[lang] .sr-group { font-family: var(--mono); }
+html[lang] .lang-opt small { font-family: var(--mono); }
+html[lang] .stat span { font-family: var(--mono); }
+html[lang] .term { font-family: var(--mono); }
+html[lang] .tab { font-family: var(--mono); }
+html[lang] .proj a { font-family: var(--mono); }
+html[lang] .cmdline code { font-family: var(--mono); }
+html[lang] .tag { font-family: var(--mono); }
+html[lang] .repo-meta { font-family: var(--mono); }
+html[lang] .repo-link { font-family: var(--mono); }
+html[lang] .preview figcaption { font-family: var(--mono); }
+html[lang] .doc summary small { font-family: var(--mono); }
+html[lang] .cmd pre { font-family: var(--mono); }
+html[lang] .copy { font-family: var(--mono); }
+html[lang] .steps li::before { font-family: var(--mono); }
+html[lang] .key { font-family: var(--mono); }
+html[lang] .fact span { font-family: var(--mono); }
+html[lang] .sha { font-family: var(--mono); }
+html[lang] .step-card .n { font-family: var(--mono); }
+html[lang] .code-h { font-family: var(--mono); }
+html[lang] .code pre { font-family: var(--mono); }
+html[lang] .distro span { font-family: var(--mono); }
+html[lang] .news-feed-bar { font-family: var(--mono); }
+html[lang] .news-note { font-family: var(--mono); }
+html[lang] .cta .go { font-family: var(--mono); }
+html[lang] .foot h4 { font-family: var(--mono); }
+html[lang] .copyright { font-family: var(--mono); }
+html[lang] .sub { font-family: var(--mono); }
+html[lang] .news-title { font-family: var(--mono); }
+html[lang] .pkg-ver { font-family: var(--mono); }
+html[lang] .pkg-meta { font-family: var(--mono); }
+html[lang] .pkg-cmd { font-family: var(--mono); }
+html[lang] .cl-item code { font-family: var(--mono); }
+html[lang] .cl-date { font-family: var(--mono); }
+html[lang] .cl-kind { font-family: var(--mono); }
+html[lang] .th-chip { font-family: var(--mono); }
+html[lang] .th-preview { font-family: var(--mono); }
+html[lang] .th-code { font-family: var(--mono); }
+
+/* ════════════ header by screen (final rules, override the earlier breakpoints) ════════════
+   phone (760px and below): the ☰ button only, links go into the sheet.
+   tablet, TV and PC (above 760px): section links in the header, no ☰ button.
+   The header always lays out left to right, in every language. */
+.nav, .nav-inner, .nav-sheet, .nav .lang-menu { direction: ltr; }
+.nav .burger { display: none !important; }
+.nav .nav-links { display: flex !important; }
+.nav .nav-sheet { display: none !important; }
+@media (max-width: 760px) {
+  .nav .nav-links { display: none !important; }
+  .nav .burger { display: grid !important; }
+  .nav .nav-sheet.open { display: flex !important; }
+}
+
+/* Language flags: rounded rectangles, keeping the flag's own 4:3 shape */
+.lang-opt .fi, .fi {
+  width: 20px;
+  height: 15px;
+  border-radius: 4px;
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--glass-hi), 0 1px 3px rgba(0, 0, 0, .25);
+}

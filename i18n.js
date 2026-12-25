@@ -8,8 +8,8 @@ en: {
  nav_repos:"Repos", nav_apps:"Apps", nav_docs:"Commands", nav_installer:"Installer", nav_iso:"ISO", nav_setup:"Repo setup", nav_slite:"Slite", nav_community:"Community", nav_get:"Get ISO",
  search_placeholder:"Search repos, commands, sections…", search_empty:"No matches", search_group_repos:"Repositories", search_group_docs:"Commands", search_group_sections:"Sections",
  theme_dark:"Dark", theme_light:"Light", menu:"Menu", copy:"Copy", copied:"Copied",
- hero_badge:"Tunisian · Indie · Arch-based", hero_h1a:"Built for", hero_h1b:"speed and control",
- hero_lead:"SilverArch Linux is the first Tunisian indie Linux distribution, built on Arch.",
+ hero_badge:"International · Indie · Arch-based", hero_h1a:"Built for", hero_h1b:"speed and control",
+ hero_lead:"SilverArch Linux is an international, open source Linux distribution built on Arch, by the SilverArch Linux Project. Founded in Tunisia, open to contributors worldwide.",
  btn_iso:"Download ISO", btn_repos:"Browse repositories", btn_discord:"Discord",
  stat_repos:"Repositories", stat_pkgs:"Repo packages", stat_license:"License", stat_arch:"Architecture",
  explore_eyebrow:"// explore", explore_h2:"Everything in one place", explore_lead:"Projects, apps, the installer, pacman and the distribution.",
@@ -18,7 +18,7 @@ en: {
  apps_eyebrow:"// apps", apps_h2:"My apps", apps_lead:"Pick an app to open its page: what it does, how to install it and where its commands are documented.",
  app_about:"About", app_install:"Install / run", app_features:"Features", app_docs:"Open command reference", app_github:"Source on GitHub", app_none:"No page for this one yet",
  docs_eyebrow:"// reference", docs_h2:"Command reference", docs_lead:"Only commands that exist in the code. Open a tool to read it.",
- installer_eyebrow:"// installer", installer_h2:"Install SilverArch with silverss", installer_lead:"A guided terminal interface. Every step, in order:",
+ installer_eyebrow:"// installer", installer_h2:"Install SilverArch with silveruim", installer_lead:"A guided terminal interface. Every step, in order:",
  keys_move:"move", keys_select:"select", keys_back:"back", keys_skip:"skip", keys_cancel:"cancel", keys_quit:"quit",
  iso_eyebrow:"// installation media", iso_h2:"Download the ISO", iso_lead:"Verify the checksum before you install.",
  iso_size:"Size", iso_boot:"Boot", iso_sha:"SHA256", iso_copy:"Copy checksum", iso_download:"Open release page",
@@ -30,15 +30,15 @@ en: {
  slite_targets:"Target distributions", slite_listed:"listed",
  origin_eyebrow:"// origin", origin_h2:"Built by Silvercore",
  origin_p1:"SilverArch Linux started as a personal project by Silvercore, a Linux distribution engineer from Tunisia, aimed at real performance rather than synthetic benchmarks.",
- origin_p2:"It is the first Tunisian indie Linux distribution, built on Arch, with a multilingual community.",
+ origin_p2:"Today it is an international project under the SilverArch Linux Project, built on Arch, with a multilingual community open to contributors everywhere.",
  news_title:"Latest from Phoronix", news_loading:"Loading…", news_fail:"News feed unavailable.", news_live:"live", news_rss:"RSS",
  community_eyebrow:"// community", community_h2:"Get involved", community_lead:"Speakers of Arabic, French, English and Russian are welcome.",
  community_discord:"Join the Discord server", community_github:"Browse the code", community_wiki:"Read the wiki", community_contact:"Contact the maintainer",
  palestine_title:"We stand with Palestine.", palestine_text:"Free Palestine.", palestine_btn:"Learn more about the Palestine war",
- distro_title:"SilverArch Linux", distro_text:"A Tunisian indie Linux distribution based on Arch.",
+ distro_title:"SilverArch Linux", distro_text:"An international indie Linux distribution based on Arch, by the SilverArch Linux Project.",
  distro_base:"Base: Arch Linux, rolling release, x86_64", distro_repo:"Repository: SilverNebula, signed with its own key",
- distro_tools:"Tools: silverpurge, silverflux, silvergrab, silverss installer, Slite", distro_license:"License: GPL-3.0",
- footer_tag:"Tunisian indie, Arch-based, minimal.", footer_project:"Project", footer_docs:"Docs", footer_community:"Community"
+ distro_tools:"Tools: silverpurge, silverflux, silvergrab, silveruim installer, Slite", distro_license:"License: GPL-3.0",
+ footer_tag:"International, indie, Arch-based, minimal. By the SilverArch Linux Project.", footer_project:"Project", footer_docs:"Docs", footer_community:"Community"
 },
 ar: {
  lab_eyebrow:"// المختبر", lab_h2:"أدوات في الموقع", lab_lead:"بيانات حية من المستودع الحقيقي وGitHub والمثبّت.", pkg_h:"البحث عن الحزم", pkg_note:"تُقرأ من x86_64/silvernebula.db في المستودع.", pkg_loading:"جارٍ تحميل قاعدة الحزم…", pkg_fail:"تعذّر قراءة قاعدة الحزم الآن.", pkg_empty:"لا توجد حزم مطابقة.", cl_h:"سجل التغييرات", cl_note:"أحدث الالتزامات من GitHub مصنّفة حسب النوع.", cl_loading:"جارٍ تحميل الالتزامات…", cl_fail:"تعذّر تحميل الالتزامات.", cl_feat:"ميزة", cl_fix:"إصلاح", cl_other:"أخرى", th_h:"سمات المثبّت", th_note:"اختر سمة لمعاينة ألوان المثبّت. لا يغيّر هذا الموقع.",
@@ -57,7 +57,7 @@ ar: {
  apps_eyebrow:"// التطبيقات", apps_h2:"تطبيقاتي", apps_lead:"اختر تطبيقاً لفتح صفحته: ماذا يفعل، وكيف تثبّته، وأين توثَّق أوامره.",
  app_about:"نبذة", app_install:"التثبيت / التشغيل", app_features:"المميزات", app_docs:"افتح مرجع الأوامر", app_github:"المصدر على GitHub", app_none:"لا توجد صفحة لهذا بعد",
  docs_eyebrow:"// المرجع", docs_h2:"مرجع الأوامر", docs_lead:"أوامر موجودة في الكود فقط. افتح أداة لقراءتها.",
- installer_eyebrow:"// المثبّت", installer_h2:"ثبّت SilverArch بـ silverss", installer_lead:"واجهة طرفية موجّهة. كل خطوة بالترتيب:",
+ installer_eyebrow:"// المثبّت", installer_h2:"ثبّت SilverArch بـ silveruim", installer_lead:"واجهة طرفية موجّهة. كل خطوة بالترتيب:",
  keys_move:"تنقّل", keys_select:"اختيار", keys_back:"رجوع", keys_skip:"تخطٍّ", keys_cancel:"إلغاء", keys_quit:"خروج",
  iso_eyebrow:"// وسائط التثبيت", iso_h2:"حمّل الـ ISO", iso_lead:"تحقّق من المجموع الاختباري قبل التثبيت.",
  iso_size:"الحجم", iso_boot:"الإقلاع", iso_sha:"SHA256", iso_copy:"انسخ المجموع", iso_download:"فتح صفحة الإصدار",
@@ -76,7 +76,7 @@ ar: {
  palestine_title:"نقف مع فلسطين.", palestine_text:"فلسطين حرة.", palestine_btn:"اعرف المزيد عن حرب فلسطين",
  distro_title:"SilverArch Linux", distro_text:"توزيعة لينكس تونسية مستقلة مبنية على Arch.",
  distro_base:"الأساس: Arch Linux، إصدار متدحرج، x86_64", distro_repo:"المستودع: SilverNebula، موقّع بمفتاحه الخاص",
- distro_tools:"الأدوات: silverpurge وsilverflux وsilvergrab ومثبّت silverss وSlite", distro_license:"الرخصة: GPL-3.0",
+ distro_tools:"الأدوات: silverpurge وsilverflux وsilvergrab ومثبّت silveruim وSlite", distro_license:"الرخصة: GPL-3.0",
  footer_tag:"تونسية مستقلة، مبنية على Arch، خفيفة.", footer_project:"المشروع", footer_docs:"الأوامر", footer_community:"المجتمع"
 },
 fr: {
@@ -96,7 +96,7 @@ fr: {
  apps_eyebrow:"// applications", apps_h2:"Mes applications", apps_lead:"Choisissez une application pour ouvrir sa page : ce qu'elle fait, comment l'installer et où sont documentées ses commandes.",
  app_about:"À propos", app_install:"Installer / lancer", app_features:"Fonctionnalités", app_docs:"Ouvrir la référence des commandes", app_github:"Source sur GitHub", app_none:"Pas encore de page pour celle-ci",
  docs_eyebrow:"// référence", docs_h2:"Référence des commandes", docs_lead:"Uniquement des commandes présentes dans le code. Ouvrez un outil pour le lire.",
- installer_eyebrow:"// installateur", installer_h2:"Installer SilverArch avec silverss", installer_lead:"Une interface guidée dans le terminal. Chaque étape, dans l'ordre :",
+ installer_eyebrow:"// installateur", installer_h2:"Installer SilverArch avec silveruim", installer_lead:"Une interface guidée dans le terminal. Chaque étape, dans l'ordre :",
  keys_move:"naviguer", keys_select:"choisir", keys_back:"retour", keys_skip:"passer", keys_cancel:"annuler", keys_quit:"quitter",
  iso_eyebrow:"// support d'installation", iso_h2:"Télécharger l'ISO", iso_lead:"Vérifiez la somme de contrôle avant l'installation.",
  iso_size:"Taille", iso_boot:"Démarrage", iso_sha:"SHA256", iso_copy:"Copier la somme", iso_download:"Ouvrir la page de version",
@@ -115,7 +115,7 @@ fr: {
  palestine_title:"Nous soutenons la Palestine.", palestine_text:"Palestine libre.", palestine_btn:"En savoir plus sur la guerre en Palestine",
  distro_title:"SilverArch Linux", distro_text:"Une distribution Linux indépendante tunisienne basée sur Arch.",
  distro_base:"Base : Arch Linux, rolling release, x86_64", distro_repo:"Dépôt : SilverNebula, signé avec sa propre clé",
- distro_tools:"Outils : silverpurge, silverflux, silvergrab, installateur silverss, Slite", distro_license:"Licence : GPL-3.0",
+ distro_tools:"Outils : silverpurge, silverflux, silvergrab, installateur silveruim, Slite", distro_license:"Licence : GPL-3.0",
  footer_tag:"Tunisienne, indépendante, basée sur Arch, minimale.", footer_project:"Projet", footer_docs:"Commandes", footer_community:"Communauté"
 },
 ru: {
@@ -135,7 +135,7 @@ ru: {
  apps_eyebrow:"// приложения", apps_h2:"Мои приложения", apps_lead:"Выберите приложение, чтобы открыть его страницу: что делает, как установить и где описаны команды.",
  app_about:"Описание", app_install:"Установка / запуск", app_features:"Возможности", app_docs:"Открыть справочник команд", app_github:"Исходники на GitHub", app_none:"Страницы для этого пока нет",
  docs_eyebrow:"// справка", docs_h2:"Справочник команд", docs_lead:"Только команды, которые есть в коде. Откройте инструмент, чтобы прочитать.",
- installer_eyebrow:"// установщик", installer_h2:"Установка SilverArch через silverss", installer_lead:"Пошаговый интерфейс в терминале. Все шаги по порядку:",
+ installer_eyebrow:"// установщик", installer_h2:"Установка SilverArch через silveruim", installer_lead:"Пошаговый интерфейс в терминале. Все шаги по порядку:",
  keys_move:"навигация", keys_select:"выбор", keys_back:"назад", keys_skip:"пропуск", keys_cancel:"отмена", keys_quit:"выход",
  iso_eyebrow:"// установочный носитель", iso_h2:"Скачать ISO", iso_lead:"Проверьте контрольную сумму перед установкой.",
  iso_size:"Размер", iso_boot:"Загрузка", iso_sha:"SHA256", iso_copy:"Копировать сумму", iso_download:"Открыть страницу релиза",
@@ -154,7 +154,7 @@ ru: {
  palestine_title:"Мы с Палестиной.", palestine_text:"Свободную Палестину.", palestine_btn:"Узнать больше о войне в Палестине",
  distro_title:"SilverArch Linux", distro_text:"Тунисский независимый дистрибутив Linux на базе Arch.",
  distro_base:"Основа: Arch Linux, rolling release, x86_64", distro_repo:"Репозиторий: SilverNebula, подписан собственным ключом",
- distro_tools:"Инструменты: silverpurge, silverflux, silvergrab, установщик silverss, Slite", distro_license:"Лицензия: GPL-3.0",
+ distro_tools:"Инструменты: silverpurge, silverflux, silvergrab, установщик silveruim, Slite", distro_license:"Лицензия: GPL-3.0",
  footer_tag:"Тунисский, независимый, на базе Arch, минималистичный.", footer_project:"Проект", footer_docs:"Команды", footer_community:"Сообщество"
 },
 es: {
@@ -174,7 +174,7 @@ es: {
  apps_eyebrow:"// apps", apps_h2:"Mis apps", apps_lead:"Elige una app para abrir su página: qué hace, cómo instalarla y dónde están documentados sus comandos.",
  app_about:"Acerca de", app_install:"Instalar / ejecutar", app_features:"Funciones", app_docs:"Abrir referencia de comandos", app_github:"Código en GitHub", app_none:"Aún no hay página para esta",
  docs_eyebrow:"// referencia", docs_h2:"Referencia de comandos", docs_lead:"Solo comandos que existen en el código. Abre una herramienta para leerla.",
- installer_eyebrow:"// instalador", installer_h2:"Instala SilverArch con silverss", installer_lead:"Una interfaz de terminal guiada. Cada paso, en orden:",
+ installer_eyebrow:"// instalador", installer_h2:"Instala SilverArch con silveruim", installer_lead:"Una interfaz de terminal guiada. Cada paso, en orden:",
  keys_move:"mover", keys_select:"seleccionar", keys_back:"atrás", keys_skip:"omitir", keys_cancel:"cancelar", keys_quit:"salir",
  iso_eyebrow:"// medio de instalación", iso_h2:"Descarga la ISO", iso_lead:"Verifica la suma de comprobación antes de instalar.",
  iso_size:"Tamaño", iso_boot:"Arranque", iso_sha:"SHA256", iso_copy:"Copiar suma", iso_download:"Abrir página de la versión",
@@ -193,7 +193,7 @@ es: {
  palestine_title:"Estamos con Palestina.", palestine_text:"Palestina libre.", palestine_btn:"Más información sobre la guerra en Palestina",
  distro_title:"SilverArch Linux", distro_text:"Una distribución Linux independiente tunecina basada en Arch.",
  distro_base:"Base: Arch Linux, rolling release, x86_64", distro_repo:"Repositorio: SilverNebula, firmado con su propia clave",
- distro_tools:"Herramientas: silverpurge, silverflux, silvergrab, instalador silverss, Slite", distro_license:"Licencia: GPL-3.0",
+ distro_tools:"Herramientas: silverpurge, silverflux, silvergrab, instalador silveruim, Slite", distro_license:"Licencia: GPL-3.0",
  footer_tag:"Tunecino, independiente, basado en Arch, minimalista.", footer_project:"Proyecto", footer_docs:"Comandos", footer_community:"Comunidad"
 },
 id: {
@@ -213,7 +213,7 @@ id: {
  apps_eyebrow:"// aplikasi", apps_h2:"Aplikasi saya", apps_lead:"Pilih aplikasi untuk membuka halamannya: fungsinya, cara instal, dan tempat perintahnya didokumentasikan.",
  app_about:"Tentang", app_install:"Instal / jalankan", app_features:"Fitur", app_docs:"Buka referensi perintah", app_github:"Kode sumber di GitHub", app_none:"Belum ada halaman untuk yang ini",
  docs_eyebrow:"// referensi", docs_h2:"Referensi perintah", docs_lead:"Hanya perintah yang ada di kode. Buka alat untuk membacanya.",
- installer_eyebrow:"// penginstal", installer_h2:"Instal SilverArch dengan silverss", installer_lead:"Antarmuka terminal terpandu. Setiap langkah, berurutan:",
+ installer_eyebrow:"// penginstal", installer_h2:"Instal SilverArch dengan silveruim", installer_lead:"Antarmuka terminal terpandu. Setiap langkah, berurutan:",
  keys_move:"pindah", keys_select:"pilih", keys_back:"kembali", keys_skip:"lewati", keys_cancel:"batal", keys_quit:"keluar",
  iso_eyebrow:"// media instalasi", iso_h2:"Unduh ISO", iso_lead:"Verifikasi checksum sebelum menginstal.",
  iso_size:"Ukuran", iso_boot:"Boot", iso_sha:"SHA256", iso_copy:"Salin checksum", iso_download:"Buka halaman rilis",
@@ -232,7 +232,7 @@ id: {
  palestine_title:"Kami berdiri bersama Palestina.", palestine_text:"Bebaskan Palestina.", palestine_btn:"Pelajari lebih lanjut tentang perang Palestina",
  distro_title:"SilverArch Linux", distro_text:"Distribusi Linux independen dari Tunisia berbasis Arch.",
  distro_base:"Basis: Arch Linux, rolling release, x86_64", distro_repo:"Repositori: SilverNebula, ditandatangani dengan kuncinya sendiri",
- distro_tools:"Alat: silverpurge, silverflux, silvergrab, penginstal silverss, Slite", distro_license:"Lisensi: GPL-3.0",
+ distro_tools:"Alat: silverpurge, silverflux, silvergrab, penginstal silveruim, Slite", distro_license:"Lisensi: GPL-3.0",
  footer_tag:"Tunisia, independen, berbasis Arch, minimalis.", footer_project:"Proyek", footer_docs:"Perintah", footer_community:"Komunitas"
 },
 bn: {
@@ -252,7 +252,7 @@ bn: {
  apps_eyebrow:"// অ্যাপ", apps_h2:"আমার অ্যাপ", apps_lead:"এর পাতা খুলতে একটি অ্যাপ বাছুন: এটি কী করে, কীভাবে ইনস্টল করবেন এবং এর কমান্ড কোথায় লেখা আছে।",
  app_about:"পরিচিতি", app_install:"ইনস্টল / চালান", app_features:"বৈশিষ্ট্য", app_docs:"কমান্ড রেফারেন্স খুলুন", app_github:"GitHub-এ সোর্স", app_none:"এটির জন্য এখনো কোনো পাতা নেই",
  docs_eyebrow:"// রেফারেন্স", docs_h2:"কমান্ড রেফারেন্স", docs_lead:"শুধু কোডে থাকা কমান্ড। পড়তে একটি টুল খুলুন।",
- installer_eyebrow:"// ইনস্টলার", installer_h2:"silverss দিয়ে SilverArch ইনস্টল করুন", installer_lead:"একটি নির্দেশিত টার্মিনাল ইন্টারফেস। প্রতিটি ধাপ, ক্রমানুসারে:",
+ installer_eyebrow:"// ইনস্টলার", installer_h2:"silveruim দিয়ে SilverArch ইনস্টল করুন", installer_lead:"একটি নির্দেশিত টার্মিনাল ইন্টারফেস। প্রতিটি ধাপ, ক্রমানুসারে:",
  keys_move:"সরান", keys_select:"বাছুন", keys_back:"ফিরে যান", keys_skip:"এড়িয়ে যান", keys_cancel:"বাতিল", keys_quit:"বের হন",
  iso_eyebrow:"// ইনস্টলেশন মিডিয়া", iso_h2:"ISO ডাউনলোড করুন", iso_lead:"ইনস্টল করার আগে চেকসাম যাচাই করুন।",
  iso_size:"আকার", iso_boot:"বুট", iso_sha:"SHA256", iso_copy:"চেকসাম কপি", iso_download:"রিলিজ পাতা খুলুন",
@@ -271,7 +271,7 @@ bn: {
  palestine_title:"আমরা ফিলিস্তিনের পাশে আছি।", palestine_text:"স্বাধীন ফিলিস্তিন।", palestine_btn:"ফিলিস্তিন যুদ্ধ সম্পর্কে আরও জানুন",
  distro_title:"SilverArch Linux", distro_text:"Arch-ভিত্তিক একটি তিউনিশীয় স্বাধীন Linux ডিস্ট্রিবিউশন।",
  distro_base:"ভিত্তি: Arch Linux, rolling release, x86_64", distro_repo:"রিপোজিটরি: SilverNebula, নিজস্ব কী দিয়ে স্বাক্ষরিত",
- distro_tools:"টুলস: silverpurge, silverflux, silvergrab, silverss ইনস্টলার, Slite", distro_license:"লাইসেন্স: GPL-3.0",
+ distro_tools:"টুলস: silverpurge, silverflux, silvergrab, silveruim ইনস্টলার, Slite", distro_license:"লাইসেন্স: GPL-3.0",
  footer_tag:"তিউনিশীয়, স্বাধীন, Arch-ভিত্তিক, মিনিমাল।", footer_project:"প্রকল্প", footer_docs:"কমান্ড", footer_community:"কমিউনিটি"
 },
 ur: {
@@ -291,7 +291,7 @@ ur: {
  apps_eyebrow:"// ایپس", apps_h2:"میری ایپس", apps_lead:"اس کا صفحہ کھولنے کے لیے ایک ایپ منتخب کریں: یہ کیا کرتی ہے، کیسے انسٹال کریں اور اس کی کمانڈز کہاں درج ہیں۔",
  app_about:"تعارف", app_install:"انسٹال / چلائیں", app_features:"خصوصیات", app_docs:"کمانڈ حوالہ کھولیں", app_github:"GitHub پر سورس", app_none:"اس کے لیے ابھی کوئی صفحہ نہیں",
  docs_eyebrow:"// حوالہ", docs_h2:"کمانڈ حوالہ", docs_lead:"صرف وہ کمانڈز جو کوڈ میں موجود ہیں۔ پڑھنے کے لیے کوئی ٹول کھولیں۔",
- installer_eyebrow:"// انسٹالر", installer_h2:"silverss کے ساتھ SilverArch انسٹال کریں", installer_lead:"ایک رہنمائی شدہ ٹرمینل انٹرفیس۔ ہر مرحلہ، ترتیب وار:",
+ installer_eyebrow:"// انسٹالر", installer_h2:"silveruim کے ساتھ SilverArch انسٹال کریں", installer_lead:"ایک رہنمائی شدہ ٹرمینل انٹرفیس۔ ہر مرحلہ، ترتیب وار:",
  keys_move:"حرکت", keys_select:"منتخب", keys_back:"واپس", keys_skip:"چھوڑیں", keys_cancel:"منسوخ", keys_quit:"بند کریں",
  iso_eyebrow:"// انسٹالیشن میڈیا", iso_h2:"ISO ڈاؤن لوڈ کریں", iso_lead:"انسٹال کرنے سے پہلے چیکسم کی تصدیق کریں۔",
  iso_size:"سائز", iso_boot:"بوٹ", iso_sha:"SHA256", iso_copy:"چیکسم کاپی کریں", iso_download:"ریلیز صفحہ کھولیں",
@@ -310,7 +310,7 @@ ur: {
  palestine_title:"ہم فلسطین کے ساتھ ہیں۔", palestine_text:"آزاد فلسطین۔", palestine_btn:"فلسطین جنگ کے بارے میں مزید جانیں",
  distro_title:"SilverArch Linux", distro_text:"Arch پر مبنی ایک تیونسی آزاد Linux ڈسٹری بیوشن۔",
  distro_base:"بنیاد: Arch Linux، rolling release، x86_64", distro_repo:"ریپوزٹری: SilverNebula، اپنی کلید سے دستخط شدہ",
- distro_tools:"ٹولز: silverpurge، silverflux، silvergrab، silverss انسٹالر، Slite", distro_license:"لائسنس: GPL-3.0",
+ distro_tools:"ٹولز: silverpurge، silverflux، silvergrab، silveruim انسٹالر، Slite", distro_license:"لائسنس: GPL-3.0",
  footer_tag:"تیونسی، آزاد، Arch پر مبنی، کم سے کم۔", footer_project:"پروجیکٹ", footer_docs:"کمانڈز", footer_community:"کمیونٹی"
 },
 ms: {
@@ -330,7 +330,7 @@ ms: {
  apps_eyebrow:"// apl", apps_h2:"Apl saya", apps_lead:"Pilih apl untuk membuka halamannya: apa fungsinya, cara pemasangan dan tempat arahannya didokumenkan.",
  app_about:"Perihal", app_install:"Pasang / jalankan", app_features:"Ciri", app_docs:"Buka rujukan arahan", app_github:"Sumber di GitHub", app_none:"Belum ada halaman untuk yang ini",
  docs_eyebrow:"// rujukan", docs_h2:"Rujukan arahan", docs_lead:"Hanya arahan yang wujud dalam kod. Buka alat untuk membacanya.",
- installer_eyebrow:"// pemasang", installer_h2:"Pasang SilverArch dengan silverss", installer_lead:"Antara muka terminal berpandu. Setiap langkah, mengikut urutan:",
+ installer_eyebrow:"// pemasang", installer_h2:"Pasang SilverArch dengan silveruim", installer_lead:"Antara muka terminal berpandu. Setiap langkah, mengikut urutan:",
  keys_move:"alih", keys_select:"pilih", keys_back:"kembali", keys_skip:"langkau", keys_cancel:"batal", keys_quit:"keluar",
  iso_eyebrow:"// media pemasangan", iso_h2:"Muat turun ISO", iso_lead:"Sahkan checksum sebelum memasang.",
  iso_size:"Saiz", iso_boot:"Boot", iso_sha:"SHA256", iso_copy:"Salin checksum", iso_download:"Buka halaman keluaran",
@@ -349,7 +349,7 @@ ms: {
  palestine_title:"Kami berdiri bersama Palestin.", palestine_text:"Palestin merdeka.", palestine_btn:"Ketahui lebih lanjut tentang perang Palestin",
  distro_title:"SilverArch Linux", distro_text:"Taburan Linux bebas Tunisia berasaskan Arch.",
  distro_base:"Asas: Arch Linux, rolling release, x86_64", distro_repo:"Repositori: SilverNebula, ditandatangani dengan kuncinya sendiri",
- distro_tools:"Alatan: silverpurge, silverflux, silvergrab, pemasang silverss, Slite", distro_license:"Lesen: GPL-3.0",
+ distro_tools:"Alatan: silverpurge, silverflux, silvergrab, pemasang silveruim, Slite", distro_license:"Lesen: GPL-3.0",
  footer_tag:"Tunisia, bebas, berasaskan Arch, minimalis.", footer_project:"Projek", footer_docs:"Arahan", footer_community:"Komuniti"
 },
 fa: {
@@ -369,7 +369,7 @@ fa: {
  apps_eyebrow:"// برنامه‌ها", apps_h2:"برنامه‌های من", apps_lead:"یک برنامه را برای باز کردن صفحه‌اش انتخاب کنید: کارکرد، روش نصب و محل مستندات دستوراتش.",
  app_about:"درباره", app_install:"نصب / اجرا", app_features:"ویژگی‌ها", app_docs:"باز کردن مرجع دستورات", app_github:"سورس در GitHub", app_none:"هنوز صفحه‌ای برای این مورد نیست",
  docs_eyebrow:"// مرجع", docs_h2:"مرجع دستورات", docs_lead:"فقط دستوراتی که در کد وجود دارند. برای خواندن، یک ابزار را باز کنید.",
- installer_eyebrow:"// نصب‌کننده", installer_h2:"نصب SilverArch با silverss", installer_lead:"یک رابط ترمینالی راهنمایی‌شده. هر مرحله، به ترتیب:",
+ installer_eyebrow:"// نصب‌کننده", installer_h2:"نصب SilverArch با silveruim", installer_lead:"یک رابط ترمینالی راهنمایی‌شده. هر مرحله، به ترتیب:",
  keys_move:"جابجایی", keys_select:"انتخاب", keys_back:"بازگشت", keys_skip:"رد شدن", keys_cancel:"لغو", keys_quit:"خروج",
  iso_eyebrow:"// رسانه نصب", iso_h2:"دانلود ISO", iso_lead:"پیش از نصب، checksum را بررسی کنید.",
  iso_size:"اندازه", iso_boot:"بوت", iso_sha:"SHA256", iso_copy:"کپی checksum", iso_download:"باز کردن صفحه انتشار",
@@ -388,7 +388,7 @@ fa: {
  palestine_title:"ما با فلسطین هستیم.", palestine_text:"فلسطین آزاد.", palestine_btn:"بیشتر درباره جنگ فلسطین بدانید",
  distro_title:"SilverArch Linux", distro_text:"یک توزیع لینوکس مستقل تونسی مبتنی بر Arch.",
  distro_base:"پایه: Arch Linux، rolling release، x86_64", distro_repo:"مخزن: SilverNebula، امضاشده با کلید خودش",
- distro_tools:"ابزارها: silverpurge، silverflux، silvergrab، نصب‌کننده silverss، Slite", distro_license:"مجوز: GPL-3.0",
+ distro_tools:"ابزارها: silverpurge، silverflux، silvergrab، نصب‌کننده silveruim، Slite", distro_license:"مجوز: GPL-3.0",
  footer_tag:"تونسی، مستقل، مبتنی بر Arch، مینیمال.", footer_project:"پروژه", footer_docs:"دستورات", footer_community:"کمیونیتی"
 }
 };

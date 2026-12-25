@@ -17,11 +17,11 @@ window.SA_DATA = {
               ar: "غلاف لـ pacman بواجهة شبيهة بـ paru للتثبيت والحذف والبحث.",
               fr: "Surcouche pacman à l'interface type paru pour installer, supprimer et chercher des paquets.",
               ru: "Обёртка над pacman в стиле paru для установки, удаления и поиска." } },
-    { name: "Silveruim", lang: "C + Py + Nim", tag: "Installer", commits: 20, updated: "2026-10-17", url: "https://github.com/s1lverarch/SilverSaphire",
-      desc: { en: "The SilverArch installer, run as silveruim. Guided terminal UI with themes and a full install flow.",
-              ar: "مثبّت SilverArch، يُشغَّل بالأمر silverss. واجهة طرفية موجّهة مع سمات وتدفق تثبيت كامل.",
-              fr: "L'installateur SilverArch, lancé avec silverss. TUI guidée avec thèmes et installation complète.",
-              ru: "Установщик SilverArch, запускается как silverss. Пошаговый TUI с темами и полной установкой." } },
+    { name: "silveruim", lang: "C, Python, Nim, C++", tag: "Installer", commits: 20, updated: "2026-10-17", url: "https://github.com/s1lverarch/silveruim",
+      desc: { en: "Written in C, Python, Nim and C++. The SilverArch installer, run as silveruim. Guided terminal UI with themes and a full install flow.",
+              ar: "مثبّت SilverArch، يُشغَّل بالأمر silveruim. واجهة طرفية موجّهة مع سمات وتدفق تثبيت كامل.",
+              fr: "L'installateur SilverArch, lancé avec silveruim. TUI guidée avec thèmes et installation complète.",
+              ru: "Установщик SilverArch, запускается как silveruim. Пошаговый TUI с темами и полной установкой." } },
     { name: "silvernebula", lang: "Arch ISO", tag: "Build hub + repo", commits: 4, updated: "stable", url: "https://github.com/s1lverarch/silvernebula",
       desc: { en: "Build hub: ISO profiles, installers and the signed pacman repository for x86_64.",
               ar: "مركز البناء: ملفات ISO والمثبّتات ومستودع pacman الموقّع لـ x86_64.",
@@ -69,13 +69,13 @@ window.SA_DATA = {
                   ar: ["تثبيت وحذف وبحث وتحديث", "يسأل عن الاحتفاظ بالإعدادات عند الحذف", "يحتاج root فقط للأوامر التي تغيّر النظام"],
                   fr: ["Installer, supprimer, chercher et mettre à jour", "Demande de garder les fichiers de config lors de la suppression", "Root requis seulement pour les commandes qui modifient le système"],
                   ru: ["Установка, удаление, поиск и обновление", "Спрашивает, сохранить ли конфиги при удалении", "Root нужен только для команд, меняющих систему"] } },
-    { id: "silverss", icon: "settings", name: "silverss", repo: "SilverSaphire",
+    { id: "silveruim", icon: "settings", name: "silveruim", repo: "silveruim",
       desc: { en: "Installer", ar: "المثبّت", fr: "Installateur", ru: "Установщик" },
       about: { en: "The SilverArch installer: a guided terminal interface with themes, language, disk, bootloader, kernel, desktop and review.",
                ar: "مثبّت SilverArch: واجهة طرفية موجّهة مع سمات ولغة وقرص ومحمّل إقلاع ونواة وسطح مكتب ومراجعة.",
                fr: "L'installateur SilverArch : interface guidée avec thèmes, langue, disque, chargeur, noyau, bureau et récapitulatif.",
                ru: "Установщик SilverArch: пошаговый интерфейс с темами, языком, диском, загрузчиком, ядром, рабочим столом и проверкой." },
-      install: "sudo silverss", docId: "silverss",
+      install: "sudo silveruim", docId: "silveruim",
       features: { en: ["21 steps, any optional step can be skipped", "Custom timezone: type Region/City", "Renamed from ss to avoid a clash with iproute2"],
                   ar: ["21 خطوة، ويمكن تخطي الاختيارية", "منطقة زمنية مخصصة: اكتب Region/City", "أُعيدت تسميته من ss لتفادي التعارض مع iproute2"],
                   fr: ["21 étapes, les étapes optionnelles peuvent être ignorées", "Fuseau personnalisé : tapez Région/Ville", "Renommé depuis ss pour éviter un conflit avec iproute2"],
@@ -93,7 +93,7 @@ window.SA_DATA = {
                   ru: ["Без демона и sudo", "50 целевых дистрибутивов, перечисленных на сайте"] } }
   ],
 
-  /* Installer steps in order (silverss). */
+  /* Installer steps in order (silveruim). */
   steps: [
     { en: "Theme", ar: "السمة", fr: "Thème", ru: "Тема" },
     { en: "Language", ar: "اللغة", fr: "Langue", ru: "Язык" },
@@ -155,9 +155,9 @@ window.SA_DATA = {
                ar: ["-S وR- وSyu- تحتاج root وتتوقف برسالة إن لم تُستعمل بصلاحياته.", "كل فعل يعرض القائمة أولاً وينتظر التأكيد."],
                fr: ["-S, -R et -Syu demandent root et s'arrêtent avec un message sans lui.", "Chaque action affiche la liste d'abord et attend confirmation."],
                ru: ["-S, -R и -Syu требуют root и без него выводят сообщение и завершаются.", "Каждое действие сначала показывает список и ждёт подтверждения."] } },
-    { id: "silverss", title: "silverss", sub: "SilverArch installer",
+    { id: "silveruim", title: "silveruim", sub: "SilverArch installer",
       blocks: [
-        { cmd: "sudo silverss", note: { en: "start the installer (renamed from ss to avoid a clash with iproute2)", ar: "تشغيل المثبّت (أُعيد تسميته من ss لتفادي التعارض مع iproute2)", fr: "lancer l'installateur (renommé depuis ss pour éviter un conflit avec iproute2)", ru: "запуск установщика (переименован из ss из-за конфликта с iproute2)" } }
+        { cmd: "sudo silveruim", note: { en: "start the installer (renamed from ss to avoid a clash with iproute2)", ar: "تشغيل المثبّت (أُعيد تسميته من ss لتفادي التعارض مع iproute2)", fr: "lancer l'installateur (renommé depuis ss pour éviter un conflit avec iproute2)", ru: "запуск установщика (переименован из ss из-за конфликта с iproute2)" } }
       ],
       facts: { en: ["Keys: ↑ ↓ move, enter select, b back, s or tab skip optional steps, esc cancel input, q quit.", "Timezone: pick from the list, or choose Custom and type Region/City (for example Africa/Algiers)."],
                ar: ["المفاتيح: ↑ ↓ للتنقل، enter للاختيار، b للرجوع، s أو tab لتخطي الخطوات الاختيارية، esc لإلغاء الإدخال، q للخروج.", "المنطقة الزمنية: اختر من القائمة، أو Custom واكتب Region/City (مثلاً Africa/Algiers)."],
@@ -165,7 +165,7 @@ window.SA_DATA = {
                ru: ["Клавиши: ↑ ↓ навигация, enter выбор, b назад, s или tab пропуск необязательных шагов, esc отмена ввода, q выход.", "Часовой пояс: выберите из списка или Custom и введите Регион/Город (например Africa/Algiers)."] } },
     { id: "repo", title: "silvernebula repo", sub: "add to pacman (signed)",
       blocks: [
-        { cmd: "curl -fLO https://s1lverarch.github.io/linuxdistro/keys/silvernebula.gpg\ngpg --show-keys --with-fingerprint silvernebula.gpg", note: { en: "step 1: download the public key and check the fingerprint", ar: "الخطوة 1: حمّل المفتاح العمومي وتحقّق من البصمة", fr: "étape 1 : téléchargez la clé publique et vérifiez l'empreinte", ru: "шаг 1: скачайте открытый ключ и проверьте отпечаток" } },
+        { cmd: "curl -fLO https://silverarch.pages.dev/keys/silvernebula.gpg\ngpg --show-keys --with-fingerprint silvernebula.gpg", note: { en: "step 1: download the public key and check the fingerprint", ar: "الخطوة 1: حمّل المفتاح العمومي وتحقّق من البصمة", fr: "étape 1 : téléchargez la clé publique et vérifiez l'empreinte", ru: "шаг 1: скачайте открытый ключ и проверьте отпечаток" } },
         { cmd: "sudo pacman-key --add silvernebula.gpg\nsudo pacman-key --lsign-key 8EA07B2205012BA364DBB14BCC892E251DCD1C44", note: { en: "step 2: import the key into pacman and mark it trusted", ar: "الخطوة 2: استورد المفتاح في pacman وعلّمه موثوقاً", fr: "étape 2 : importez la clé dans pacman et marquez-la de confiance", ru: "шаг 2: импортируйте ключ в pacman и отметьте доверенным" } },
         { cmd: "[silvernebula]\nSigLevel = Required DatabaseOptional\nServer   = https://raw.githubusercontent.com/s1lverarch/silvernebula/main/$arch", note: { en: "step 3: add the repository with signatures required", ar: "الخطوة 3: أضف المستودع مع اشتراط التوقيع", fr: "étape 3 : ajoutez le dépôt avec signatures obligatoires", ru: "шаг 3: добавьте репозиторий с обязательной подписью" } },
         { cmd: "sudo pacman -Syu\nsudo pacman -S silvernebula-keyring", note: { en: "step 4: sync, then install the keyring package", ar: "الخطوة 4: مزامنة ثم تثبيت حزمة المفاتيح", fr: "étape 4 : synchroniser, puis installer le paquet de clés", ru: "шаг 4: синхронизация и установка пакета ключей" } }
@@ -197,5 +197,5 @@ window.SA_DATA = {
     ]
   },
 
-  links: { discord: "https://discord.gg/eBgVHSPru9", github: "https://github.com/s1lverarch", wiki: "https://silverarchlinux.miraheze.org/wiki/", email: "s1lv3rcore@proton.me", site: "https://s1lverarch.github.io/linuxdistro/", unrwa: "https://www.unrwa.org", phoronix: "https://www.phoronix.com/rss.php" }
+  links: { discord: "https://discord.gg/eBgVHSPru9", github: "https://github.com/s1lverarch", wiki: "https://silverarchlinux.miraheze.org/wiki/", email: "s1lv3rcore@proton.me", site: "https://silverarch.pages.dev/", unrwa: "https://www.unrwa.org", phoronix: "https://www.phoronix.com/rss.php" }
 };

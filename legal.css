@@ -164,3 +164,15 @@ html[dir="rtl"] .legal-back {
 
 /* Bengali: Baloo Da 2 */
 html[lang="bn"], html[lang="bn"] body, html[lang="bn"] :is(h1,h2,h3,h4,h5,h6,p,li,a,span,b,strong,small,button,label,summary,div,input,textarea,td,th,.legal,.legal-back) { font-family: 'Baloo Da 2', 'Noto Sans Bengali', system-ui, sans-serif; }
+
+/* Latin letters everywhere in Orbitron. Other scripts fall back per character. Code stays monospace. */
+html[lang] body, html[lang] body :is(h1,h2,h3,h4,h5,h6,p,li,a,span,b,strong,small,button,label,summary,div,td,th,.legal,.legal-back) {
+  font-family: 'Orbitron', 'Baloo Bhaijaan 2', 'Baloo Da 2', 'Noto Sans Bengali', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+}
+html[lang] body :is(code, pre, kbd, samp) { font-family: var(--mono, monospace); }
+
+/* Monospace labels and code: JetBrains Mono (restores every var(--mono) rule above the Orbitron override) */
+
+
+/* Top bar always lays out left to right, in every language */
+.legal-nav, .legal-nav .lang-menu { direction: ltr; }

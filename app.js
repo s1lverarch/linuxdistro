@@ -241,7 +241,7 @@
     '<span class="ok">✓</span> silverpurge ready (dry-run by default)',
     '<span class="ok">✓</span> silvergrab ready (pacman wrapper)',
     '<span class="ok">✓</span> silvernebula repository reachable',
-    '<span class="p">$</span> sudo silverss  <span class="dim"># installer</span>'
+    '<span class="p">$</span> sudo silveruim  <span class="dim"># installer</span>'
   ];
   function runBoot() {
     const box = $("#boot-body");
